@@ -1,4 +1,4 @@
-# inventoryandwarehouse
+# stockify
 
 Built by **madiha** with CodeAIBC Studio.
 

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Showcase - CodeAIBC Inventory</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/stylex.css">
+  <style>
+    .show-hero { text-align: center; padding: 3rem 1rem 2rem; }
+    .show-hero h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: .5rem; }
+    .show-hero p { color: #64748b; max-width: 640px; margin: 0 auto; }
+    .show-section { margin-top: 2.5rem; }
+    .show-section h2 { margin-bottom: 1rem; }
+    .show-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .show-links a { display: block; padding: 16px 18px; border-radius: 12px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.06); text-decoration: none; color: #1e293b; border: 1px solid #e2e8f0; transition: transform .2s, box-shadow .2s; }
+    .show-links a:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,.1); }
+    .show-links strong { display: block; margin-bottom: 4px; }
+    .show-links span { font-size: .9rem; color: #64748b; }
+    .show-tag { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: #e0f2fe; color: #0369a1; margin-left: 6px; }
+    .show-stack { display: flex; flex-wrap: wrap; gap: 10px; }
+    .show-stack span { background: #f1f5f9; padding: 8px 14px; border-radius: 999px; font-size: .9rem; }
+  </style>
+</head>
+<body class="public-page">
+  <header class="sx-navbar">
+    <div class="sx-container">
+      <a class="sx-logo" href="index.html">Code<span>AIBC</span> Inventory</a>
+      <nav class="sx-navlinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="sx-btn sx-btn-outline sx-btn-sm" href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sx-container">
+    <section class="show-hero">
+      <h1>CodeAIBC Inventory &amp; Warehouse SaaS</h1>
+      <p>Ek complete inventory management system: public website, subscription signup, aur storekeeper/manager dashboard. Neeche se har page khol kar dekh sakte hain.</p>
+    </section>
+
+    <section class="show-section">
+      <h2>Public Website</h2>
+      <div class="show-links">
+        <a href="index.html"><strong>Home</strong><span>Landing page aur hero section</span></a>
+        <a href="about.html"><strong>About</strong><span>Company story aur visual</span></a>
+        <a href="features.html"><strong>Features</strong><span>Items, stock in/out, transfers, alerts</span></a>
+        <a href="services.html"><strong>Services</strong><span>Self-service SaaS aur setup</span></a>
+        <a href="contact.html"><strong>Contact</strong><span>Contact form (database mein save hota hai)</span></a>
+        <a href="signup.html"><strong>Sign up <span class="show-tag">PKR 6,000/mo</span></strong><span>Naya business account banayein</span></a>
+        <a href="login.html"><strong>Login</strong><span>Manager, storekeeper ya admin login</span></a>
+      </div>
+    </section>
+
+    <section class="show-section">
+      <h2>Dashboard (App)</h2>
+      <p class="sx-text-muted">Login ke baad ye pages khulte hain. Demo login: <strong>manager@demo.test</strong> / <strong>Demo@123</strong> (seed.sql ke mutabiq).</p>
+      <div class="show-links">
+        <a href="app/index.html"><strong>Dashboard</strong><span>Totals, low-stock count, quick actions</span></a>
+        <a href="app/items.html"><strong>Items</strong><span>SKU, price, reorder level CRUD</span></a>
+        <a href="app/warehouses.html"><strong>Warehouses</strong><span>Multi-warehouse setup</span></a>
+        <a href="app/suppliers.html"><strong>Suppliers</strong><span>Supplier directory</span></a>
+        <a href="app/stock-in.html"><strong>Stock In</strong><span>Maal receive karna</span></a>
+        <a href="app/stock-out.html"><strong>Stock Out</strong><span>Maal issue karna (stock negative nahi hota)</span></a>
+        <a href="app/transfers.html"><strong>Transfers</strong><span>Warehouses ke beech stock move</span></a>
+        <a href="app/count.html"><strong>Physical Count</strong><span>Shelf count aur adjustment</span></a>
+        <a href="app/movements.html"><strong>Movements</strong><span>Complete stock history</span></a>
+        <a href="app/alerts.html"><strong>Low-Stock Alerts</strong><span>Reorder level se neeche items</span></a>
+        <a href="app/report.html"><strong>Stock Report</strong><span>Date range report, print-ready</span></a>
+        <a href="app/users.html"><strong>Storekeepers</strong><span>Staff accounts (manager only)</span></a>
+        <a href="app/billing.html"><strong>Billing</strong><span>Subscription aur payment history</span></a>
+      </div>
+    </section>
+
+    <section class="show-section">
+      <h2>Tech Stack</h2>
+      <div class="show-stack">
+        <span>HTML5 &amp; CSS3</span>
+        <span>Vanilla JavaScript (AJAX / fetch)</span>
+        <span>PHP 8 (PDO, prepared statements)</span>
+        <span>MySQL 8 / MariaDB</span>
+        <span>bcrypt password hashing</span>
+        <span>CSRF protection</span>
+      </div>
+    </section>
+
+    <section class="show-section">
+      <h2>Kaise chalayein (How to run)</h2>
+      <ol>
+        <li>XAMPP / WAMP mein Apache aur MySQL start karein.</li>
+        <li>phpMyAdmin mein <code>stockify</code> database banayein.</li>
+        <li><code>database/schema.sql</code> chalayein, phir <code>database/seed.sql</code> chalayein.</li>
+        <li><code>config/config.php</code> mein DB username/password check karein.</li>
+        <li>Browser mein <code>index.html</code> ya <code>showcase.html</code> kholen (PHP server ke saath, jaise <code>http://localhost/stockify/</code>).</li>
+      </ol>
+      <p class="sx-text-muted">Note: API (PHP) backend local server par chalta hai; sirf HTML file double-click karne se login/data kaam nahi karega.</p>
+    </section>
+  </main>
+
+  <footer class="sx-footer">
+    <div class="sx-container"><div class="sx-footer-bottom">&copy; <span data-year></span> CodeAIBC. All rights reserved.</div></div>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/public.js"></script>
+</body>
+</html>
