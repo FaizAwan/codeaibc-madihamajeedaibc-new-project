@@ -3,205 +3,278 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | Stockify Inventory Management</title>
-  <meta name="description" content="Contact the Stockify team for demos, pricing, support and partnership questions about our warehouse inventory management software.">
-  <link rel="canonical" href="contact.html">
-  <meta property="og:title" content="Contact Us | Stockify">
-  <meta property="og:description" content="Get in touch with Stockify for demos, pricing and support.">
+  <title>Contact Stockify | Warehouse Inventory Support</title>
+  <meta name="description" content="Contact Stockify for warehouse inventory software support, demos and sales. Call, email or send us a message.">
+  <link rel="canonical" href="https://stockify.example/contact.html">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Stockify">
+  <meta property="og:description" content="Reach the Stockify team for support, demos and sales.">
+  <meta property="og:url" content="https://stockify.example/contact.html">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles/stylex.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stockify",
+    "url": "https://stockify.example",
+    "email": "mailto:support@stockify.example",
+    "telephone": "+92 300 0000000",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+92 300 0000000",
+      "email": "support@stockify.example",
+      "contactType": "customer support",
+      "availableLanguage": ["English"]
+    }
+  }
+  </script>
+  <style>
+    .contact-hero { padding: 56px 0 24px; text-align: center; }
+    .contact-hero h1 { margin: 0 0 12px; font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; }
+    .contact-hero p { margin: 0 auto; max-width: 60ch; color: #4b5563; }
+    .contact-grid { display: grid; gap: 20px; grid-template-columns: 1fr; padding: 24px 0 56px; }
+    @media (min-width: 900px) { .contact-grid { grid-template-columns: 1fr 1.1fr; align-items: start; } }
+    .contact-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 22px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .contact-card h2 { margin: 0 0 14px; font-size: 1.15rem; }
+    .contact-item { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #f1f5f9; }
+    .contact-item:first-of-type { border-top: 0; }
+    .contact-icon { flex: 0 0 40px; height: 40px; border-radius: 10px; background: #eef2ff; color: #3730a3; display: grid; place-items: center; font-weight: 700; }
+    .contact-item .label { font-size: .85rem; color: #6b7280; margin: 0; }
+    .contact-item a, .contact-item span.value { font-weight: 600; color: #111827; word-break: break-word; text-decoration: none; }
+    .contact-item a:hover, .contact-item a:focus-visible { color: #3730a3; text-decoration: underline; }
+    .contact-item a:focus-visible, .btn:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #a5b4fc; outline-offset: 2px; }
+    address { font-style: normal; line-height: 1.6; }
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table td { padding: 6px 0; }
+    .hours-table td:last-child { text-align: right; font-weight: 600; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; border-radius: 10px; border: 1px solid #3730a3; background: #3730a3; color: #fff; font-weight: 600; text-decoration: none; cursor: pointer; transition: background .2s ease, transform .15s ease; }
+    .btn:hover { background: #312e81; }
+    .btn:active { transform: translateY(1px); }
+    .btn[disabled] { opacity: .6; cursor: not-allowed; }
+    .btn.ghost { background: #fff; color: #3730a3; }
+    .btn.ghost:hover { background: #eef2ff; }
+    form .field { display: grid; gap: 6px; margin-bottom: 14px; }
+    form label { font-weight: 600; font-size: .92rem; }
+    form input, form select, form textarea { width: 100%; padding: 11px 12px; border: 1px solid #d1d5db; border-radius: 10px; font: inherit; background: #fff; }
+    form textarea { min-height: 130px; resize: vertical; }
+    .field-error { color: #b91c1c; font-size: .85rem; min-height: 1em; }
+    .form-status { margin-top: 12px; padding: 12px; border-radius: 10px; display: none; }
+    .form-status.success { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+    .form-status.error { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+    .hp { position: absolute; left: -9999px; }
+    .muted { color: #6b7280; font-size: .9rem; margin: 10px 0 0; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
-
-  <!-- ===== Header / Navigation ===== -->
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a href="index.html" class="brand" aria-label="Stockify home">
-        <img src="assets/stockify-logo.svg" alt="Stockify logo" width="140" height="36">
-      </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="features.html">Features</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html" aria-current="page">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <a href="login.html" class="btn btn-ghost">Login</a>
-        <a href="signup.html" class="btn btn-primary">Get Started</a>
-      </div>
-    </div>
+    <a href="index.html" class="brand"><img src="assets/stockify-logo.svg" alt="Stockify home" height="36"></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">Features</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html" class="btn">Sign up</a>
+    </nav>
   </header>
 
-  <main>
-    <!-- ===== Page Hero ===== -->
-    <section class="page-hero">
-      <div class="container">
-        <p class="eyebrow">Contact Us</p>
-        <h1>We would love to hear from you</h1>
-        <p class="lead">
-          Ask for a live demo, pricing, technical support or a partnership.
-          Our team replies within one business day.
-        </p>
-      </div>
+  <main class="container">
+    <section class="contact-hero">
+      <h1>Get in touch with Stockify</h1>
+      <p>Questions about warehouse inventory software, a demo, or support with your account? Reach us by phone, email or the form below.</p>
     </section>
 
-    <!-- ===== Contact Details + Form ===== -->
-    <section class="section">
-      <div class="container contact-grid">
+    <div class="contact-grid">
+      <section class="contact-card" aria-labelledby="details-title">
+        <h2 id="details-title">Contact details</h2>
 
-        <!-- Contact information (update these details) -->
-        <aside class="contact-info" aria-label="Contact information">
-          <h2>Get in touch</h2>
-
-          <div class="contact-card">
-            <h3>Email</h3>
-            <p><a href="mailto:info@stockify.example">info@stockify.example</a></p>
-            <p><a href="mailto:support@stockify.example">support@stockify.example</a> (support)</p>
+        <div class="contact-item" id="item-phone">
+          <div class="contact-icon" aria-hidden="true">T</div>
+          <div>
+            <p class="label">Phone</p>
+            <a href="tel:+923000000000">+92 300 0000000</a>
           </div>
-
-          <div class="contact-card">
-            <h3>Phone</h3>
-            <p><a href="tel:+920000000000">+92 000 0000000</a></p>
-          </div>
-
-          <div class="contact-card">
-            <h3>WhatsApp</h3>
-            <p><a href="https://wa.me/920000000000" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>
-          </div>
-
-          <div class="contact-card">
-            <h3>Office address</h3>
-            <p>Street address, Area<br>City, Province, Postal code<br>Country</p>
-          </div>
-
-          <div class="contact-card">
-            <h3>Office hours</h3>
-            <p>Monday to Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 2:00 PM<br>Sunday: Closed</p>
-          </div>
-
-          <div class="contact-card">
-            <h3>Follow us</h3>
-            <p>
-              <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> &middot;
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> &middot;
-              <a href="https://x.com/" target="_blank" rel="noopener">X (Twitter)</a>
-            </p>
-          </div>
-        </aside>
-
-        <!-- Contact form -->
-        <div class="contact-form-wrap">
-          <h2>Send us a message</h2>
-          <form id="contactForm" class="contact-form" novalidate>
-            <div class="form-row">
-              <label for="cName">Full name <span aria-hidden="true">*</span></label>
-              <input type="text" id="cName" name="name" required autocomplete="name">
-            </div>
-            <div class="form-row">
-              <label for="cEmail">Email <span aria-hidden="true">*</span></label>
-              <input type="email" id="cEmail" name="email" required autocomplete="email">
-            </div>
-            <div class="form-row">
-              <label for="cCompany">Company (optional)</label>
-              <input type="text" id="cCompany" name="company" autocomplete="organization">
-            </div>
-            <div class="form-row">
-              <label for="cTopic">Topic</label>
-              <select id="cTopic" name="topic">
-                <option value="demo">Request a demo</option>
-                <option value="pricing">Pricing</option>
-                <option value="support">Technical support</option>
-                <option value="partnership">Partnership</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
-            <div class="form-row">
-              <label for="cMessage">Message <span aria-hidden="true">*</span></label>
-              <textarea id="cMessage" name="message" rows="5" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block">Send message</button>
-            <p id="contactStatus" class="form-status" role="status" aria-live="polite"></p>
-          </form>
         </div>
 
-      </div>
-    </section>
+        <div class="contact-item" id="item-whatsapp">
+          <div class="contact-icon" aria-hidden="true">W</div>
+          <div>
+            <p class="label">WhatsApp</p>
+            <a href="https://wa.me/923000000000" rel="noopener">Chat with us on WhatsApp</a>
+          </div>
+        </div>
 
-    <!-- ===== Map / Location ===== -->
-    <section class="section section-alt">
-      <div class="container">
-        <h2>Visit our office</h2>
-        <p>Come by during office hours. Please book a meeting first so we can prepare a demo for you.</p>
-      </div>
-    </section>
+        <div class="contact-item" id="item-email">
+          <div class="contact-icon" aria-hidden="true">@</div>
+          <div>
+            <p class="label">Email</p>
+            <a href="mailto:support@stockify.example">support@stockify.example</a>
+          </div>
+        </div>
+
+        <div class="contact-item" id="item-address">
+          <div class="contact-icon" aria-hidden="true">A</div>
+          <div>
+            <p class="label">Office address</p>
+            <address>
+              REPLACE: Street address, Floor / Suite<br>
+              REPLACE: City, REPLACE: State / Province REPLACE: Postal code<br>
+              REPLACE: Country
+            </address>
+            <a href="#" class="muted">Open in maps (add map link in config)</a>
+          </div>
+        </div>
+
+        <div class="contact-item" id="item-hours">
+          <div class="contact-icon" aria-hidden="true">H</div>
+          <div style="flex:1">
+            <p class="label">Business hours</p>
+            <table class="hours-table">
+              <tbody>
+                <tr><td>Monday - Friday</td><td>9:00 AM - 6:00 PM</td></tr>
+                <tr><td>Saturday</td><td>10:00 AM - 2:00 PM</td></tr>
+                <tr><td>Sunday</td><td>Closed</td></tr>
+              </tbody>
+            </table>
+            <p class="muted">We usually reply within one business day.</p>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn" href="tel:+923000000000">Call now</a>
+          <a class="btn ghost" href="mailto:support@stockify.example">Email us</a>
+        </div>
+      </section>
+
+      <section class="contact-card" aria-labelledby="form-title">
+        <h2 id="form-title">Send us a message</h2>
+        <form id="contactForm" action="api/contact.php" method="post" novalidate>
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-error">
+            <span class="field-error" id="name-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="email-error">
+            <span class="field-error" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required aria-describedby="topic-error">
+              <option value="">Choose a topic</option>
+              <option value="demo">Book a demo</option>
+              <option value="sales">Sales question</option>
+              <option value="support">Technical support</option>
+              <option value="other">Something else</option>
+            </select>
+            <span class="field-error" id="topic-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required minlength="10" maxlength="2000" aria-describedby="message-error"></textarea>
+            <span class="field-error" id="message-error" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn" id="submitBtn">Send message</button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
   </main>
 
-  <!-- ===== Footer ===== -->
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <img src="assets/stockify-logo.svg" alt="Stockify logo" width="140" height="36">
-        <p>Smart warehouse inventory management for growing businesses.</p>
-      </div>
-      <div>
-        <h3>Company</h3>
-        <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="features.html">Features</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul>
-          <li><a href="mailto:info@stockify.example">info@stockify.example</a></li>
-          <li><a href="tel:+920000000000">+92 000 0000000</a></li>
-          <li>Street address, City, Country</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Account</h3>
-        <ul>
-          <li><a href="login.html">Login</a></li>
-          <li><a href="signup.html">Sign up</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2025 Stockify. All rights reserved.</p>
-    </div>
+    <p>Stockify &middot; <a href="mailto:support@stockify.example">support@stockify.example</a> &middot; <a href="tel:+923000000000">+92 300 0000000</a></p>
   </footer>
 
-  <script src="js/public.js"></script>
   <script>
-    // Simple front-end validation and confirmation message.
-    // Replace with a real endpoint (api/contact.php) when the backend is ready.
-    document.getElementById('contactForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var status = document.getElementById('contactStatus');
-      var name = document.getElementById('cName').value.trim();
-      var email = document.getElementById('cEmail').value.trim();
-      var message = document.getElementById('cMessage').value.trim();
+    (function () {
+      var form = document.getElementById('contactForm');
+      var status = document.getElementById('formStatus');
+      var submitBtn = document.getElementById('submitBtn');
 
-      if (!name || !email || !message) {
-        status.textContent = 'Please fill in name, email and message.';
-        status.className = 'form-status error';
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        status.textContent = 'Please enter a valid email address.';
-        status.className = 'form-status error';
-        return;
+      function setError(id, msg) {
+        var el = document.getElementById(id + '-error');
+        var input = document.getElementById(id);
+        if (el) el.textContent = msg || '';
+        if (input) input.setAttribute('aria-invalid', msg ? 'true' : 'false');
       }
 
-      status.textContent = 'Thank you! Your message has been received. We will reply soon.';
-      status.className = 'form-status success';
-      this.reset();
-    });
+      function validate() {
+        var ok = true;
+        var name = form.name.value.trim();
+        var email = form.email.value.trim();
+        var topic = form.topic.value;
+        var message = form.message.value.trim();
+
+        setError('name', name.length < 2 ? 'Please enter your name (at least 2 characters).' : '');
+        if (name.length < 2) ok = false;
+
+        var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        setError('email', emailOk ? '' : 'Please enter a valid email address.');
+        if (!emailOk) ok = false;
+
+        setError('topic', topic ? '' : 'Please choose a topic.');
+        if (!topic) ok = false;
+
+        setError('message', message.length < 10 ? 'Message should be at least 10 characters.' : '');
+        if (message.length < 10) ok = false;
+
+        return ok;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        status.className = 'form-status';
+        status.textContent = '';
+
+        if (form.website.value) return; // honeypot: silently drop bots
+        if (!validate()) {
+          status.className = 'form-status error';
+          status.textContent = 'Please fix the highlighted fields and try again.';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(form)).toString()
+        })
+          .then(function (res) {
+            if (!res.ok) throw new Error('Request failed');
+            return res.json().catch(function () { return {}; });
+          })
+          .then(function () {
+            status.className = 'form-status success';
+            status.textContent = 'Thank you! Your message has been sent. We will reply soon.';
+            form.reset();
+          })
+          .catch(function () {
+            status.className = 'form-status error';
+            status.textContent = 'Sorry, we could not send your message. Please email us directly or try again.';
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send message';
+          });
+      });
+    })();
   </script>
 </body>
 </html>
