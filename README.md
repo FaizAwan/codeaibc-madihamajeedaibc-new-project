@@ -1,2 +1,5 @@
-# codeaibc-madihamajeedaibc-new-project
-inventoryandwarehouse by madiha
+# inventoryandwarehouse
+
+Built by **madiha** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/madihamajeedaibc/new-project/

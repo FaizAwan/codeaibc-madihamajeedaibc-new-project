@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding so emojis and accents display correctly -->
+  <meta charset="UTF-8" />
+  <!-- Makes the page scale properly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A beginner HTML, CSS and JavaScript starter page." />
+  <title>My First Web Page</title>
+
+  <!-- Link to our external stylesheet (relative path) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header: the top of the page -->
+  <header class="site-header">
+    <h1>Hello, HTML!</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#todo">To-Do</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About section: plain text and a list -->
+    <section id="about" class="card">
+      <h2>About this page</h2>
+      <p>
+        HTML (HyperText Markup Language) gives a web page its <strong>structure</strong>.
+        CSS controls the <em>look</em>, and JavaScript adds <em>behavior</em>.
+      </p>
+      <ul>
+        <li>Tags like <code>&lt;h1&gt;</code> and <code>&lt;p&gt;</code> describe content.</li>
+        <li>Attributes like <code>id</code> and <code>class</code> add extra information.</li>
+        <li>Links use <code>&lt;a href="..."&gt;</code>.</li>
+      </ul>
+    </section>
+
+    <!-- To-do section: a tiny interactive app -->
+    <section id="todo" class="card">
+      <h2>Simple To-Do List</h2>
+
+      <!-- A form lets the user type and submit -->
+      <form id="todo-form" class="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Add a task..."
+          required
+          aria-label="New task"
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list">
+        <!-- Items are added here by js/app.js -->
+      </ul>
+      <p class="muted">Tasks done: <span id="done-count">0</span></p>
+    </section>
+
+    <!-- Counter section: a button that changes a number -->
+    <section class="card">
+      <h2>Click Counter</h2>
+      <p>You have clicked <strong id="click-count">0</strong> times.</p>
+      <button id="click-btn" type="button">Click me</button>
+    </section>
+
+    <!-- Contact section: a basic form -->
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send</button>
+        <p id="form-status" class="muted" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> My First Web Page. Made with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <!-- JavaScript at the end of body so the HTML loads first -->
+  <script src="js/app.js"></script>
+</body>
+</html>
